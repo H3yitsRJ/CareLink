@@ -1,35 +1,52 @@
+
 # CareLink
 
-## Introduction
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Platform](https://img.shields.io/badge/Platform-Android-green)
+![Language](https://img.shields.io/badge/Language-Kotlin-purple)
+![Status](https://img.shields.io/badge/Status-Capstone%20Pre--release-orange)
 
-CareLink is an Android healthcare coordination application designed to help
-individuals and caregivers organize important health-related information in
-one convenient location. The goal of CareLink is to make managing medications,
-appointments, care tasks, and health concerns easier and more accessible.
+[![Download CareLink APK](https://img.shields.io/badge/Download-CareLink%20APK-brightgreen?style=for-the-badge&logo=android)](https://github.com/H3yitsRJ/CareLink/releases/download/v1.0.0/app-release.apk)
 
-Managing healthcare information can become difficult when information is
-spread across calendars, notes, medication bottles, and other applications.
-CareLink provides a centralized application where users can keep track of
-this information and quickly view what needs their attention.
+## About CareLink
 
-CareLink is designed with simplicity and accessibility in mind. The interface
-uses clear navigation, readable text, and easy-to-understand screens so that
-users of different ages and technical experience levels can use the
-application.
+CareLink is an Android healthcare coordination application designed to help individuals and caregivers organize important health-related information in one convenient location. The goal of CareLink is to make managing medications, appointments, care tasks, and health concerns easier and more accessible.
 
+Managing healthcare information can become difficult when information is spread across calendars, notes, medication bottles, and other applications. CareLink provides a centralized application where users can keep track of this information and quickly view what needs their attention.
 
+CareLink is designed with simplicity and accessibility in mind. The interface uses clear navigation, readable text, and easy-to-understand screens so that users of different ages and technical experience levels can use the application.
+
+CareLink was developed as part of the 2026 Computer Science Capstone Project at Full Sail University.
+
+## Download CareLink
+
+The initial CareLink release is now available for download through GitHub Releases.
+
+| Release Information | Details |
+|---|---|
+| Version | 1.0.0 |
+| Version Code | 1 |
+| Release Date | November 29, 2026 |
+| Platform | Android |
+| APK Size | 3.34 MB |
+| Release Type | Educational Capstone Pre-release |
+| Digital Signature | Verified |
+
+[Download CareLink v1.0.0 APK](https://github.com/H3yitsRJ/CareLink/releases/download/v1.0.0/app-release.apk)
+
+[View Release Notes](https://github.com/H3yitsRJ/CareLink/releases/tag/v1.0.0)
 
 ## Features
 
-CareLink includes the following healthcare management features:
-
 ### User Accounts
+
 - User registration and login with Firebase Authentication
 - User profile creation and management
 - Personalized dashboard with live user information
 - Secure account logout
 
 ### Medication Management
+
 - Add, edit, view, and delete medications
 - Track medication names, dosages, and schedules
 - Schedule medication reminders and notifications
@@ -37,75 +54,87 @@ CareLink includes the following healthcare management features:
 - Track medication refills and remaining quantities
 
 ### Appointment Management
+
 - Add, edit, and view healthcare appointments
 - View appointment details
 - Track upcoming appointments
 
 ### Care Tasks and Health Concerns
+
 - Create and manage care tasks
 - Assign low, medium, or high task priorities
 - Record and manage health concerns
 - View important healthcare information
 
 ### Caregiver Access
+
 - Connect caregivers with care recipients
 - Manage caregiver access permissions
 - Allow authorized caregivers to view patient information
 - Support access to medications and health concerns
 
 ### Care History
+
 - View recorded healthcare activities
 - Track medication dose history
 - View caregiver access activity
 - Filter care history by activity type
 
 ### User Interface
+
 - Navigation between major application screens
 - Consistent CareLink colors and styling
 - Readable text and accessible screen layouts
 - User-friendly interface for patients and caregivers
 
-
-
 ## Technologies
 
-CareLink is being developed using the following technologies:
+CareLink was developed using the following technologies:
 
 - **Android Studio** - Primary development environment
-- **Kotlin** - Programming language used for Android development
-- **Jetpack Compose** - Used to build the application's user interface
-- **Firebase** - Provides backend services for the application
-- **Firebase Authentication** - Used for user account authentication
-- **Cloud Firestore** - Used to store and retrieve application data
-- **Git** - Used for version control
-- **GitHub** - Used for source code management and team collaboration
-- **Figma** - Used to create wireframes and design the user interface
-
+- **Kotlin** - Android programming language
+- **Jetpack Compose** - Application user interface
+- **Firebase** - Backend application services
+- **Firebase Authentication** - User account authentication
+- **Cloud Firestore** - Cloud-based application data storage
+- **Git** - Version control
+- **GitHub** - Source code management and team collaboration
+- **GitHub Actions** - Continuous integration and automated build checks
+- **Figma** - Wireframes and user interface design
+- **Gradle** - Build automation and dependency management
+- **R8** - Release code shrinking, optimization, and obfuscation
+- **Android Keystore** - Secure cryptographic key storage
+- **AES-256-GCM** - Encryption for supported locally stored data
 
 ## Installation
 
-CareLink is currently under development and is not yet available through the
-Google Play Store.
+CareLink is available as a signed Android APK through GitHub Releases. Android Studio is not required to install the released application.
 
-To run the current version of CareLink:
+### Install on an Android Device
 
-1. Install Android Studio.
-2. Clone or download the CareLink GitHub repository.
-3. Open Android Studio.
-4. Select **Open** and choose the CareLink project folder.
-5. Allow Gradle to synchronize and download the required dependencies.
-6. Select an Android emulator or connect a compatible Android device.
-7. Click **Run** in Android Studio.
-8. CareLink should build and launch on the selected device.
+1. Open the CareLink GitHub release page on a compatible Android device.
+2. Download the `app-release.apk` file.
+3. Open the downloaded APK.
+4. If prompted, allow installation from the application used to download the APK.
+5. Select **Install**.
+6. Open CareLink after installation is complete.
+7. Create an account or sign in using an existing account.
+8. Grant notification permissions if you want to receive medication reminders.
 
-Users installing a future release version will not need Android Studio.
-Installation instructions will be updated when a distributable version of
-the application becomes available.
+CareLink is not currently available through the Google Play Store.
 
+### Installation Notes
+
+- CareLink requires a compatible Android device.
+- An internet connection is required for Firebase-backed services.
+- Notification permissions are required for supported reminder notifications.
+- Previously installed debug builds may need to be removed before installing the signed release APK because the signing certificates differ.
+- Uninstalling an existing application removes its locally stored application data.
+- Download the APK only from the official CareLink GitHub repository.
 
 ## Development Setup
 
-New developers working on CareLink should have the following installed:
+Developers working on CareLink should have the following installed:
 
 - Android Studio
 - Android SDK
@@ -118,14 +147,11 @@ Clone the CareLink repository using the following command:
 
     git clone https://github.com/H3yitsRJ/CareLink.git
 
-After cloning the repository, open the CareLink project folder in Android
-Studio.
+After cloning the repository, open the CareLink project folder in Android Studio.
 
 ### Build the Project
 
-After opening the project:
-
-1. Allow Android Studio to complete the Gradle synchronization.
+1. Allow Android Studio to complete Gradle synchronization.
 2. Install any requested Android SDK components.
 3. Allow the required project dependencies to download.
 4. Configure the Firebase connection if required.
@@ -133,45 +159,71 @@ After opening the project:
 6. Select the device from Android Studio.
 7. Click **Run** to compile and launch CareLink.
 
-Developers should pull the latest version of the project from GitHub before
-beginning new work. Completed changes should be pushed back to the repository
-according to the team's Git workflow.
+Developers should pull the latest version of the project from GitHub before beginning new work. Completed changes should be pushed back to the repository according to the team's Git workflow.
 
+### Build a Release APK
 
-## License
+On Windows, run the following command from the project directory:
 
-CareLink is currently being developed as an educational capstone project.
+    .\gradlew assembleRelease
 
-The project is not currently distributed under an open-source license. A
-license may be selected if CareLink is publicly distributed or developed
-beyond the capstone project.
+On macOS or Linux:
 
+    ./gradlew assembleRelease
 
-## Contributors
+To generate a signed APK, use Android Studio's **Generate Signed App Bundle or APK** option and select the release build variant.
 
-CareLink is being developed as a collaborative capstone project.
+Official release signing credentials must be stored securely and must never be committed to the GitHub repository.
 
-**Project Team:**
+## Testing and Quality Assurance
 
-- Timothy Jackson
-- Katie Lavely
-- Robert Tobiasz
-- RJ Vogel
+CareLink underwent development testing, usability evaluation, release build validation, and manual functionality testing.
 
-Additional contributors will be added as development continues.
+### Release Validation
 
+- [x] Successful Android release build
+- [x] R8 release optimization enabled
+- [x] Signed release APK generated
+- [x] APK digital signature verified
+- [x] Release APK installed on Android emulator
+- [x] Application launch verified
+- [x] Firebase login and connectivity tested
+- [x] Manual application functionality testing completed
+- [x] GitHub Actions CI checks passed
+- [x] GitHub release published
+- [x] Public APK download verified
 
+### Usability Testing
+
+Usability testing was conducted to evaluate application navigation, feature accessibility, and the overall user experience.
+
+Feedback gathered during testing helped identify opportunities to improve application functionality, interface consistency, and usability.
+
+## Security and Privacy
+
+CareLink incorporates security features intended to help protect application data and control access to healthcare information.
+
+These features include:
+
+- Firebase Authentication
+- Firestore security rules
+- Caregiver authorization and permission controls
+- Android Keystore-backed encryption
+- AES-256-GCM encryption for supported local data
+- Digitally signed release APK
+- R8 release code obfuscation
+
+CareLink is an educational application and has not undergone an independent healthcare security or regulatory compliance audit.
+
+Users should avoid entering sensitive personal or medical information when evaluating the application.
 
 ## Project Status
 
-**Current Status: Alpha / Active Development**
+**Current Status: Version 1.0.0 - Capstone Pre-release**
 
-CareLink is an Android healthcare coordination application
-currently in the Alpha development stage.
+CareLink has progressed from initial planning and interface design to a functional Android application with Firebase integration.
 
-The project has progressed beyond initial planning and design.
-Core application screens have been implemented, and several
-features are connected to Firebase services.
+The initial signed APK has been generated, verified, tested, and published through GitHub Releases.
 
 ### Completed Development
 
@@ -187,55 +239,37 @@ features are connected to Firebase services.
 - Implemented caregiver access and permission controls
 - Added Care History records and filtering
 - Improved application colors and interface consistency
+- Implemented local data encryption features
+- Configured GitHub Actions continuous integration
+- Conducted usability and functionality testing
+- Generated and verified the signed release APK
+- Published CareLink v1.0.0 through GitHub Releases
 
-### Current Development Focus
+## Known Issues and Limitations
 
-Development is focused on improving application reliability,
-refining the user interface, and testing existing features.
-
-The team continues to review Firebase permissions, improve
-caregiver functionality, and resolve issues found during testing.
-
-CareLink is not yet available as a public release.
-
-
-
-## Known Issues
-
-CareLink is currently in Alpha development. Although many
-core features are functional, additional testing is required
-before the application is ready for public release.
+Although the initial CareLink release is available for installation and evaluation, additional testing and improvements would be required before production deployment.
 
 ### Current Limitations
 
-- Some application features require further testing.
-- Caregiver permissions need additional security testing.
-- Medication reminders require testing across Android versions.
-- User interface consistency is still being refined.
-- Application performance needs further evaluation.
-- Some workflows may require additional error handling.
+- Additional testing across different Android devices and versions is recommended.
+- Caregiver permissions would benefit from further independent security testing.
+- Medication reminder reliability should be evaluated across different device configurations.
+- Additional accessibility and performance testing is recommended.
+- Some workflows may benefit from improved error handling.
+- The application is not currently available through the Google Play Store.
+- Healthcare regulatory compliance has not been independently verified.
 
 ### Resolved Issues
 
-- Resolved Firebase Firestore permission errors affecting
-  caregiver access to patient information.
+- Resolved Firebase Firestore permission errors affecting caregiver access to patient information.
 - Fixed medication saving and deletion issues.
 - Corrected medication reminder scheduling problems.
 - Improved caregiver selection and patient data access.
 - Resolved issues with Care History data retrieval.
 - Fixed several application build and navigation errors.
-
-Additional issues discovered during development will be
-documented and addressed before the final release.
-
-
-
+- Improved release build configuration and application distribution.
 
 ## Roadmap
-
-CareLink development is focused on completing testing,
-improving existing features, and preparing the application
-for its final release.
 
 ### Completed Milestones
 
@@ -253,28 +287,65 @@ for its final release.
 - [x] Add health concern tracking
 - [x] Implement caregiver access permissions
 - [x] Add Care History records and filtering
+- [x] Configure continuous integration
+- [x] Conduct usability testing
+- [x] Complete manual release functionality testing
+- [x] Generate signed release APK
+- [x] Verify APK digital signature
+- [x] Publish initial GitHub release
+- [x] Verify public APK download
 
-### Upcoming Milestones
+### Future Development Opportunities
 
-- [ ] Complete application-wide feature testing
-- [ ] Verify caregiver permissions and security rules
-- [ ] Test medication reminders on different devices
-- [ ] Improve accessibility and screen consistency
-- [ ] Add additional automated tests
-- [ ] Improve error handling and user feedback
-- [ ] Perform integration and usability testing
-- [ ] Resolve remaining bugs
-- [ ] Complete final application documentation
-- [ ] Prepare CareLink for final release
+- [ ] Expand automated test coverage
+- [ ] Conduct additional security testing
+- [ ] Test medication reminders across more Android devices
+- [ ] Expand accessibility features
+- [ ] Improve application performance
+- [ ] Enhance error handling and user feedback
+- [ ] Explore additional healthcare coordination features
+- [ ] Evaluate requirements for production deployment
+- [ ] Explore Google Play Store distribution
 
-The roadmap will be updated as development progresses
-and additional features are completed.
+## Contributors
 
+CareLink was developed as a collaborative Computer Science Capstone Project.
+
+**Project Team:**
+
+- Timothy Jackson
+- Katie Lavely
+- Robert Tobiasz
+- RJ Vogel
+
+**University:** Full Sail University
+
+**Project Year:** 2026
+
+## License
+
+CareLink was developed as an educational capstone project.
+
+The project is not currently distributed under an open-source license. Public access to the repository and APK does not grant permission to redistribute, modify, or commercially use the application beyond applicable legal permissions.
+
+A license may be selected if CareLink is developed beyond the capstone project.
 
 ## Support
 
-CareLink is currently an educational capstone project and does not have a
-public support system.
+CareLink is an educational capstone project and does not currently have a dedicated public support system.
 
-Issues discovered during development should be documented and tracked by the
-CareLink development team through the project's development workflow.
+Issues may be reported through the project's GitHub Issues page, if enabled.
+
+[CareLink GitHub Repository](https://github.com/H3yitsRJ/CareLink)
+
+## Medical Disclaimer
+
+CareLink is intended for educational and healthcare organization purposes only.
+
+The application is not a medical device and is not intended to diagnose, treat, cure, or prevent medical conditions. It should not replace professional medical advice, prescribed treatment, or emergency medical services.
+
+Users should not rely exclusively on CareLink for critical medication reminders or healthcare decisions.
+
+---
+
+**CareLink | 2026 Computer Science Capstone Project | Full Sail University**
