@@ -6,6 +6,7 @@ on:
       - main
       - develop
       - Timothy-
+      - 'release/**'
   pull_request:
     branches:
       - main
@@ -48,3 +49,6 @@ jobs:
 
       - name: Build Android app
         run: ./gradlew assembleDebug
+
+       - name: Build Android release APK
+        run: ./gradlew assembleRelease
