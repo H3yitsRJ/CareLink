@@ -50,5 +50,5 @@ jobs:
       - name: Build Android app
         run: ./gradlew assembleDebug
 
-       - name: Build Android release APK
+      - name: Build Android release APK
         run: ./gradlew assembleRelease
